@@ -1,21 +1,26 @@
-# Axiom Revenue Labs
+<p align="left"><img src="arl-avatar-500.png" width="72" alt="Axiom Revenue Labs"></p>
 
-**Building Axiom OS: A governed semantic layer for autonomous RevOps remediation.**
+# Colin Miley
 
-Axiom OS is a proprietary, API-driven SaaS platform that monitors, repairs, and protects complex B2B revenue workflows (n8n, HubSpot, Salesforce, Twenty) with zero manual IT intervention. We replace fragile, black-box automation with deterministic, version-controlled infrastructure.
+Founder of **Axiom Revenue Labs**, Dublin, Ireland.
 
-## Platform Capabilities
+I help B2B revenue and RevOps teams find where their automations lose leads, money or data, starting with the n8n and Make workflows that run the pipeline.
 
-- **Zero-Trust Structural Scan (Free):** A deterministic, in-memory analysis of workflow JSON. Identifies AUTH, resilience, brand, and data hygiene leaks against external standards (OWASP, n8n docs) without requiring API keys or credentials.
-- **Async Diagnostic Audit (€1,500):** A focused, 48-hour automated investigation into pipeline leakage, handoff failures, and CRM sync risks. Evidence-first reporting. 
-- **Axiom OS Continuous Remediation (€2,500/mo):** The autonomous revenue operating system. Features Shadow Mode pre-flight simulation, version-controlled rollbacks, and the Multimodal Content Engine for brand-compliant, automated reporting.
-- **X402 M2M Gateway:** Usage-based, metered API guardrails for autonomous AI agents, ensuring structural compliance before state-changing actions execute.
+### What Axiom Revenue Labs does
 
-## The Axiom Methodology
+- **Free scan.** Upload a workflow export (no passwords or API keys). Fixed rules flag lost-lead, security and personal-data gaps, and show which steps send data to AI. → [axiomrevenuelabs.com/scan](https://axiomrevenuelabs.com/scan)
+- **Revenue Leak Audit, €1,500.** Every workflow checked, each finding priced in euro, a 30/60/90-day fix plan, and the CISO Trust Pack for your security review. Delivered within 48 hours of your submission, reviewed by a person first.
+- **Continuous monitoring.** Ongoing checks once the fixes are in.
 
-```text
-01 Ingest      Zero-trust ingestion of structural metadata (no PII, no credentials).
-02 Analyze     Deterministic gap detection against the Governed Semantic Layer baseline.
-03 Simulate    Shadow Mode pre-flight testing of proposed remediations.
-04 Approve     1-click Human-in-the-Loop (HITL) authorization via Axiom Control Plane.
-05 Deploy      Version-controlled execution with instant rollback capability.
+### How the work is done
+
+- Checks are fixed rules, not a model's opinion. The same file gives the same result.
+- A person approves every fix and every message before it goes out.
+- Reports carry a hash, so anyone can check later that the findings were not changed.
+- Example figures on the site come from synthetic sample data, not from customers.
+
+### Contact
+
+[axiomrevenuelabs.com](https://axiomrevenuelabs.com) · hello@axiomrevenuelabs.com
+
+<sub>Colin Miley, trading as Axiom Revenue Labs.</sub>
