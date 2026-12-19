@@ -2,25 +2,27 @@
 
 # Colin Miley
 
-Founder of **Axiom Revenue Labs**, Dublin, Ireland.
+Founder of **Axiom Revenue Labs**, Dublin, Ireland. Ten years in enterprise sales at Vodafone before that.
 
-I help B2B revenue and RevOps teams find where their automations lose leads, money or data, starting with the n8n and Make workflows that run the pipeline.
+Axiom Revenue Labs is software that finds the revenue leaks hiding in your automations: the workflows that connect your CRM, ERP and invoicing in n8n, Make, Salesforce Flow and Power Automate. Each leak gets a modelled euro figure, so you can see which one to fix first.
 
-### What Axiom Revenue Labs does
+### Two ways to start
 
-- **Free scan.** Upload a workflow export (no passwords or API keys). Fixed rules flag lost-lead, security and personal-data gaps, and show which steps send data to AI. → [axiomrevenuelabs.com/scan](https://axiomrevenuelabs.com/scan)
-- **Revenue Leak Audit, €1,500.** Every workflow checked, each finding priced in euro, a 30/60/90-day fix plan, and the CISO Trust Pack for your security review. Delivered within 48 hours of your submission, reviewed by a person first.
-- **Continuous monitoring.** Ongoing checks once the fixes are in.
+- **Free scan.** Paste a workflow export and get findings in minutes: revenue-leak rules, modelled euro exposure and a grade. No credentials. Processed in memory. → [axiomrevenuelabs.com/scan](https://axiomrevenuelabs.com/scan)
+- **Revenue Leak Audit, €1,500 fixed price.** Every leak, its euro cost and the exact fix, within 48 hours of sending your workflows. Full refund if the audit finds zero critical leaks. → [axiomrevenuelabs.com/async-audit](https://axiomrevenuelabs.com/async-audit)
 
-### How the work is done
+### How it is built
 
-- Checks are fixed rules, not a model's opinion. The same file gives the same result.
+- The checks run on fixed rules, not a model's opinion. The same workflows always give the same findings.
 - A person approves every fix and every message before it goes out.
-- Reports carry a hash, so anyone can check later that the findings were not changed.
-- Example figures on the site come from synthetic sample data, not from customers.
+- I design the system, its rules and its approval steps. AI agents write the code, and I review and merge every change.
+
+### Open source
+
+- [axiom-resilience-scan](https://github.com/colin1miley-stack/axiom-resilience-scan): two of the leak rules as a GitHub Action for n8n workflow exports. Apache-2.0.
 
 ### Contact
 
-[axiomrevenuelabs.com](https://axiomrevenuelabs.com) · hello@axiomrevenuelabs.com
+[axiomrevenuelabs.com](https://axiomrevenuelabs.com) · [LinkedIn](https://www.linkedin.com/in/colin-miley/)
 
 <sub>Colin Miley, trading as Axiom Revenue Labs.</sub>
